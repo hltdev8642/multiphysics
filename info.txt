@@ -1,0 +1,7 @@
+<title>Multiphysics</title>
+<description>Combined physics mod: Progressive Destruction + Impact-Based Structural Integrity + Mass-Based Collateral.</description>
+<version>0.1.0</version>
+<type>script</type>
+<icon>ref/prgd/Preview.jpg</icon>
+<script>main.lua</script>
+<ui>options.lua</ui>
